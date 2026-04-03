@@ -1,12 +1,12 @@
 # neuravon
 
-Neuravon is my seizure-focused neurotechnology project.
+Neuravon is our seizure-focused neurotechnology project.
 
-I’m building toward a system that combines a wearable sensing device, modeling, and a companion app experience to better understand and eventually anticipate seizure activity. This repository contains an early SwiftUI prototype of the app side of that system.
+We're building toward a system that combines a wearable sensing device, modeling, and a companion app experience to understand better and eventually anticipate seizure activity. This repository contains an early SwiftUI prototype of the app side of that system.
 
 ## What this project is about
 
-My long-term goal with Neuravon is to explore how wearable seizure-focused hardware (like a patch-style device) and intelligent software could work together to give people clearer, earlier, and more actionable information around seizures.
+Our long-term goal with Neuravon is to explore how wearable seizure-focused hardware (like a patch-style device) and intelligent software could work together to provide people with clearer, earlier, and more actionable information about seizures.
 
 This app prototype is where I experiment with how that data might be structured, visualized, and surfaced to a user in a way that feels understandable and actually useful.
 
@@ -32,7 +32,7 @@ This prototype is structured around a simple layered approach:
 
 Right now, the “device layer” is not wired up yet; the app uses simulated data while I design the experience that real data will eventually feed into.
 
-## What I’m testing with this prototype
+## What we're testing with this prototype
 
 With this version of Neuravon, I’m exploring:
 
